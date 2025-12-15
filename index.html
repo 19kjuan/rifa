@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎉¡Gana iPhone 16 Pro Max!🎁 - Los Caimanes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Los Caimanes" class="logo">
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <h1 class="hero-title">🎉¡Gana iPhone 16 Pro Max!🎁</h1>
+            <div class="iphone-container">
+                <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="iPhone 16 Pro Max" class="iphone-image">
+            </div>
+            
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 47.1%"></div>
+                </div>
+                <div class="progress-text">47.1%</div>
+            </div>
+
+            <!-- Prize Value -->
+            <div class="prize-value">
+                <h2>VALOR</h2>
+                <p>$ 850 COP</p>
+            </div>
+
+            <p class="hero-description">🎯 ¡Finaliza al 100%! 🍀 Juega con Sinuano 👀 Pendiente a nuestras historias 📲</p>
+
+            <!-- Action Cards -->
+            <div class="action-cards">
+                <div class="action-card whatsapp-card">
+                    <div class="card-icon">💬</div>
+                    <div class="card-content">
+                        <h3>Grupo WhatsApp</h3>
+                        <p>Premios extras, eventos gratis y mucho más 👇🏼</p>
+                        <p>Actualizaciones exclusivas</p>
+                    </div>
+                    <a href="https://chat.whatsapp.com/F5rQeD4Cy00EwQAoiobFHK" class="card-button">Entrar</a>
+                </div>
+
+                <div class="action-card referrals-card">
+                    <div class="card-icon">👥</div>
+                    <div class="card-content">
+                        <h3>Referidos</h3>
+                        <p>Invita y gana premios</p>
+                        <p>Comisiones por referir</p>
+                    </div>
+                    <button class="card-button" onclick="openReferralModal()">Invitar</button>
+                </div>
+            </div>
+
+            <!-- Winning Tickets -->
+            <div class="winning-tickets">
+                <h3>Entradas Premiadas</h3>
+                <div class="tickets-grid">
+                    <div class="ticket-item">
+                        <div class="ticket-number">5731</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="$250.000" class="ticket-image">
+                        <div class="ticket-value">$250.000</div>
+                    </div>
+                    <div class="ticket-item">
+                        <div class="ticket-number">0041</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="$250.000" class="ticket-image">
+                        <div class="ticket-value">$250.000</div>
+                    </div>
+                    <div class="ticket-item">
+                        <div class="ticket-number">0833</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="$250.000" class="ticket-image">
+                        <div class="ticket-value">$250.000</div>
+                    </div>
+                    <div class="ticket-item winner">
+                        <div class="ticket-number">2522</div>
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="$250.000" class="ticket-image">
+                        <div class="ticket-value">$250.000</div>
+                        <div class="winner-info">
+                            <div class="winner-label">Ganador</div>
+                            <div class="winner-name">Liz Pineda</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ticket Purchase Section -->
+        <section class="ticket-purchase">
+            <h2>SELECCIONA TU CANTIDAD</h2>
+            <div class="ticket-packages">
+                <button class="package-btn" data-tickets="15" data-price="12750">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>15 ENTRADAS $12.750 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                </button>
+                <button class="package-btn" data-tickets="20" data-price="17000">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>20 ENTRADAS $17.000 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                </button>
+                <button class="package-btn popular" data-tickets="25" data-price="21250">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>25 ENTRADAS $21.250 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <div class="popular-badge">MÁS POPULAR</div>
+                </button>
+                <button class="package-btn" data-tickets="30" data-price="25500">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>30 ENTRADAS $25.500 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                </button>
+                <button class="package-btn" data-tickets="40" data-price="34000">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>40 ENTRADAS $34.000 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                </button>
+                <button class="package-btn" data-tickets="50" data-price="42500">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                    <span>50 ENTRADAS $42.500 COP</span>
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Ticket" class="package-icon">
+                </button>
+            </div>
+
+            <!-- Custom Amount -->
+            <h3>SI QUIERES COMPRAR MÁS</h3>
+            <div class="custom-purchase">
+                <label>Cantidad</label>
+                <input type="number" id="customQuantity" value="15" min="1" max="1000">
+                <button class="buy-more-btn" onclick="buyCustomAmount()">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Buy" class="buy-icon">
+                    COMPRAR MÁS
+                </button>
+            </div>
+
+            <hr class="separator">
+
+            <!-- Ticket Consultation -->
+            <div class="ticket-consultation">
+                <h3>CONSULTA TUS ENTRADAS</h3>
+                <p>Ingresa el correo electrónico con el que realizaste tu compra para ver tus entradas asignadas.</p>
+                <div class="consultation-form">
+                    <div class="email-input-container">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Email" class="email-icon">
+                        <input type="email" id="consultationEmail" placeholder="ejemplo@correo.com">
+                    </div>
+                    <button class="consult-btn" onclick="consultTickets()">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=50&q=80" alt="Search" class="search-icon">
+                        Consultar
+                    </button>
+                </div>
+                <p class="consultation-note">Si no encuentras tus entradas, verifica que estés usando el correo correcto o contáctanos por WhatsApp</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Social Media Buttons -->
+    <div class="social-buttons">
+        <button class="social-btn instagram-btn" onclick="openInstagram()">
+            <i class="fab fa-instagram"></i>
+        </button>
+        <button class="social-btn whatsapp-btn" onclick="openWhatsApp()">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Número de contacto</p>
+        <p>+57 3046034639</p>
+        <p>
+            <span>Creado por</span>
+            <button class="creator-btn" onclick="openCreator()">CreativoZen</button>
+        </p>
+        <p>Copyright © 2025 Los Caimanes | Todos los derechos reservados</p>
+    </footer>
+
+    <!-- Modals -->
+    <div id="referralModal" class="modal">
+        <div class="modal-content referral-modal">
+            <span class="close" onclick="closeReferralModal()">&times;</span>
+            <h2 class="modal-title">Sistema de Referidos</h2>
+            
+            <div class="referral-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+            </div>
+            
+            <h3 class="referral-subtitle">Genera tu Link de Referidos</h3>
+            <p class="referral-description">Ingresa tu documento para revisar tus puntos acumulados y generar tu enlace personalizado de referidos.</p>
+            
+            <div class="referral-form">
+                <label for="documentInput" class="document-label">Número de Documento *</label>
+                <div class="document-input-container">
+                    <input type="text" id="documentInput" placeholder="Ingresa tu número de documento">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="document-icon">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                </div>
+                <button class="generate-link-btn" onclick="generateReferralLink()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                    </svg>
+                    Generar Link de Referidos
+                </button>
+            </div>
+            
+            <div class="how-it-works">
+                <div class="how-it-works-header">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#667eea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <span>¿Cómo funciona?</span>
+                </div>
+                <ul class="how-it-works-list">
+                    <li>Comparte tu link personalizado con amigos</li>
+                    <li>Gana puntos por cada persona que compre</li>
+                    <li>Acumula puntos y canjéalos en compras</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
